@@ -1,35 +1,57 @@
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
-<jsp:include page = "header.jsp" />
+
+<jsp:include page="header.jsp" />
+
 <div class="container">
-    <h1>Edição de Projetos</h1>
+    <h1>Editar projeto</h1>
+
+    <p>
+        Atualize os dados do projeto cadastrado.
+        Mantenha as informações claras e completas para
+        que outras pessoas possam conhecer sua iniciativa.
+    </p>
+
     <form action="editarProjeto" method="post">
-         <input type="hidden" id="id" name="id" value="<%= request.getAttribute("id") %>">
+
+        <input type="hidden" id="id" name="id"
+               value="<%= request.getAttribute("id") %>">
+
         <div class="mb-3">
-            <label  class="form-label">Titulo</label>
-            <input type="text" class="form-control" id="titulo" name="titulo" value="<% out.print(request.getAttribute("titulo")); %>">
+            <label class="form-label" for="titulo">Nome do projeto</label>
+            <input type="text" class="form-control"
+                   id="titulo" name="titulo"
+                   value="<% out.print(request.getAttribute("titulo")); %>">
         </div>
-        
+
         <div class="mb-3">
-            <label class="form-label">Descrição</label>
-            <textarea class="form-control" id="descricao" name="descricao" rows="3" ><% out.print(request.getAttribute("descricao")); %></textarea>
+            <label class="form-label" for="descricao">Descrição do projeto</label>
+            <textarea class="form-control" id="descricao"
+                      name="descricao" rows="3"><% out.print(request.getAttribute("descricao")); %></textarea>
         </div>
-        
+
         <div class="mb-3">
-            <label  class="form-label">Link</label>
-            <input class="form-control" id="link" name="link" rows="3" value="<% out.print(request.getAttribute("link")); %>">
+            <label class="form-label" for="link">Link do projeto</label>
+            <input class="form-control" id="link" name="link"
+                   value="<% out.print(request.getAttribute("link")); %>">
         </div>
-        
-         <div class="mb-3">
-            <label  class="form-label">Tecnologias</label>
-            <input class="form-control" id="tecnologias" name="tecnologias" rows="3" value="<% out.print(request.getAttribute("tecnologias")); %>">
+
+        <div class="mb-3">
+            <label class="form-label" for="tecnologias">Tecnologias utilizadas</label>
+            <input class="form-control" id="tecnologias" name="tecnologias"
+                   value="<% out.print(request.getAttribute("tecnologias")); %>">
         </div>
-        
-         <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Data</label>
-            <input class="form-control" id="data" name="data" rows="3" value="<% out.print(request.getAttribute("data_criacao")); %>">
-         </div>
-        <button type="submit" class="btn btn-primary">Cadastro</button>
+
+        <div class="mb-3">
+            <label class="form-label" for="data">Data de criação</label>
+            <input class="form-control" id="data" name="data"
+                   value="<% out.print(request.getAttribute("data_criacao")); %>">
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Salvar alterações
+        </button>
 
     </form>
 </div>
-<jsp:include page = "footer.jsp" />
+
+<jsp:include page="footer.jsp" />

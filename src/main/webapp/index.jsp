@@ -1,36 +1,47 @@
 <section>
     <div class="container">
-        <h1 id="titulo">Seja muito bem-vindo neste site!</h1>
+        <h1 id="titulo">Bem-vindo ao nosso espaÃ§o de ideias e projetos!</h1>
         <p id="intro">
-            Aqui você adiciona uma resenha que sirva de apresentação para seu aplicativo web.
-            <a href="contatos" target="_blank">clique aqui.</a>
+			Este portal foi desenvolvido para reunir informaÃ§Ãµes,
+			          compartilhar conhecimentos e apresentar projetos que
+			          demonstram criatividade, dedicaÃ§Ã£o e aprendizado.
+			          Aqui vocÃª pode conhecer novas publicaÃ§Ãµes, acompanhar
+			          iniciativas e descobrir diferentes ideias.
+            <a href="contatos" target="_blank">Entre em contato conosco..</a>
         </p> 
         <h2>
-            Informações que você poderá encontrar neste site
+            O que vocÃª encontrarÃ¡ por aqui?
         </h2>
-        <p>   
-           <strong>Adicione uma história fictícia sobre o site:</strong> Com o propósito de facilitar o acesso da história do site.
-           Adicione informações sobre você e outras coisas que façam às pessoas querer ler essa seção.
-        </p>
-        <p>
-            <strong>Curiosidades:</strong> Para facilitar informações sobre suas curiosidades e outras informações 
-            relevantes.
-        </p>
-        <p>
-            <strong>Outras informações:</strong> Outras informações de interesse geral, poderão ser disponibilizada através desta seção.
-        </p>
-        <p>
-            Fique atento às publicações peiodicas deste site para ficar por dentro das informações mais relevantes nesta comunidade.
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
-            dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
-            non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur 
-            adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis 
-            nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit 
-            in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in 
-            culpa qui officia deserunt mollit anim id est laborum. Duis aute irure dolor in reprehenderit osçsdadsfonosdnfnoidsfgnpsdf
-            in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in 
-            culpa qui officia deserunt mollit anim id est laborum sd´pppfpkgok dçfsgmpm çpfogp sdfgdfg sdfgsdfgsdf.
-        </p>
+
+		<p>
+		    <strong>Projetos:</strong>
+		    ConheÃ§a trabalhos e iniciativas desenvolvidos por
+		    diferentes pessoas. Cada projeto representa uma ideia
+		    colocada em prÃ¡tica, com objetivos, caracterÃ­sticas
+		    e tecnologias prÃ³prias.
+		</p>
+
+		<p>
+		    <strong>NotÃ­cias e artigos:</strong>
+		    Acompanhe publicaÃ§Ãµes com informaÃ§Ãµes, novidades,
+		    conhecimentos e assuntos relevantes. Nosso objetivo
+		    Ã© tornar o compartilhamento de conteÃºdo mais acessÃ­vel
+		    e interessante.
+		</p>
+
+		<p>
+		    <strong>Compartilhamento de ideias:</strong>
+		    Este espaÃ§o tambÃ©m permite que usuÃ¡rios contribuam
+		    com novas publicaÃ§Ãµes e apresentem seus trabalhos,
+		    ampliando a troca de experiÃªncias e conhecimentos.
+		</p>
+
+		<p>
+		    Acreditamos que boas ideias merecem ser compartilhadas.
+		    Por isso, convidamos vocÃª a explorar o portal, conhecer
+		    os projetos disponÃ­veis e acompanhar nossas publicaÃ§Ãµes.
+		    Navegue pelas pÃ¡ginas e descubra tudo o que este espaÃ§o
+		    tem a oferecer!
+		</p>
     </div>
 </section>

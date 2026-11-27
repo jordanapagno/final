@@ -1,8 +1,20 @@
 <footer>
     <div class="container">
-        <div class="container-fluid">         
-           Site criado por SEU NOME COMPLETO para a disciplina ProgramaÁ„o I do Ensino MÈdio Integrado - Inform·tica do Instituto Federal Catarinense - Campus Videira.<br>
-           Todos os direitos reservados &copy; 2026
+        <div class="container-fluid">
+            <p>
+                Ideias em Movimento | Um espa√ßo para compartilhar
+                projetos, informa√ß√µes e conhecimentos.
+            </p>
+
+            <p>
+                Alterado por Jordana Pagno para a disciplina
+                Programa√ß√£o I do Ensino M√©dio Integrado em Inform√°tica
+                do Instituto Federal Catarinense - Campus Videira.
+            </p>
+
+            <p>
+                Todos os direitos reservados &copy; 2026
+            </p>
         </div>
     </div>
 </footer>
