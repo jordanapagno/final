@@ -2,13 +2,13 @@
     <div class="container">
         <div class="container-fluid">
             <p>
-                Ideias em Movimento | Um espaÃ§o para compartilhar
-                projetos, informaÃ§Ãµes e conhecimentos.
+                Ideias em Movimento | Um espaço para compartilhar
+                projetos, informações e conhecimentos.
             </p>
 
             <p>
                 Alterado por Jordana Pagno para a disciplina
-                ProgramaÃ§Ã£o I do Ensino MÃ©dio Integrado em InformÃ¡tica
+                Programação I do Ensino Médio Integrado em Informática
                 do Instituto Federal Catarinense - Campus Videira.
             </p>
 
